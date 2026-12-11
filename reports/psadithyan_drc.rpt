@@ -1,0 +1,13 @@
+** Drc report for psadithyan.kicad_pcb **
+** Created on 2026-12-08T14:49:31+0530 **
+
+** Found 1 DRC violations **
+[lib_footprint_mismatch]: Footprint 'ESP32-WROOM-32D' does not match copy in library 'RF_Module'.
+    Local override; warning
+    @(21.1500 mm, 16.5000 mm): Footprint U2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
